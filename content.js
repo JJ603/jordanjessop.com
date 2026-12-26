@@ -111,7 +111,7 @@ window.SITE_CONTENT = {
       "location": "Illinois",
       "dates": "Aug 2011 – Jul 2014",
       "domain": "Wetland ecology research",
-      "summary": "Investigated tradeoffs among ecosystem services in restored wetlands across 45 research sites.",
+      "summary": "Investigated tradeoffs among ecosystem functions in restored wetlands across 45 research sites.",
       "details": [
         "Led a comprehensive restoration ecology study across 45 restored wetlands evaluating tradeoffs among ecosystem functions. This included measuring soil organic matter decomposition, flood storage capacity, and biodiversity indicators (plant, anuran, and avian communities)",
         "Examined relationships between biodiversity support and nutrient cycling.",
@@ -131,7 +131,7 @@ window.SITE_CONTENT = {
       "location": "Millbrook, NY",
       "dates": "May 2010 – Jul 2011",
       "domain": "Forest ecosystem research",
-      "summary": "Investigated nitrogen deposition and forest carbon storage across 60 experimental plot in the Catskill Mountains",
+      "summary": "Investigated atmospheric deposition, nitrogen cycle, and forest carbon storage across 60 experimental plots in the Catskill Mountains and in the Hudson Valley of New York",
       "details": [
         "Coordinated and led field and lab research operations, technicians, and volunteers.",
         "Conducted soil coring, nitrogen mineralization assays, lysimeter collections, and tree core analysis.",
@@ -152,7 +152,7 @@ window.SITE_CONTENT = {
       "location": "Durham, NH",
       "dates": "Feb 2008 – May 2010",
       "domain": "Forest biogeochemistry",
-      "summary": "Collected ecosystem field measurements for long-term forest research and the North American Carbon Project. Field sites across New England including Bartlett Experimental Forest (NH), Harvard Forest (MA), Mount Ascutney (VT), Howland Research Forest (ME)",
+      "summary": "Collected ecosystem field measurements for long-term forest research and the North American Carbon Project (NACP) and Long Term Ecological Research (LTER) programs. Field sites across New England including Bartlett Experimental Forest (NH), Harvard Forest (MA), Mount Ascutney (VT), Howland Research Forest (ME)",
       "details": [
         "Measured soil respiration, leaf area index, forest litter composition, and nitrogen content.",
         "Applied Harvard Forest LTER protocols for experimental nitrogen applications and soil and lysimeter sampling."
